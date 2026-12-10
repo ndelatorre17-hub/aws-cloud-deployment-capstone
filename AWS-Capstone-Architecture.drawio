@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net" rtKey="38665074.aJ34LMlAmxKTsSfqPupRdYp6v_7ZLiS1">
+  <diagram name="Page-1" id="bAiuGGlABFL8brgNaAb1">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="K72uzQNjWonQBQvB_gwt-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#666666;strokeWidth=1;fontSize=13;fontColor=#333333;fillColor=#f5f5f5;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="907.5" width="830" x="-50" y="26.25" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-3" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.application_load_balancer;" value="&lt;code&gt;Application Load Balancer (ALB)&lt;/code&gt;" vertex="1">
+          <mxGeometry height="117.3" width="80" x="80" y="142.7" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-4" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="HTTP – Port 80" vertex="1">
+          <mxGeometry height="40" width="120" x="66.22" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-5" parent="1" style="sketch=0;outlineConnect=0;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_availability_zone;strokeColor=#9673a6;fillColor=#e1d5e7;verticalAlign=top;align=left;spacingLeft=30;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Availability Zone B – us-west-2b" vertex="1">
+          <mxGeometry height="100" width="210" x="20" y="449" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-50" edge="1" parent="1" source="K72uzQNjWonQBQvB_gwt-6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="K72uzQNjWonQBQvB_gwt-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-52" edge="1" parent="1" source="K72uzQNjWonQBQvB_gwt-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="K72uzQNjWonQBQvB_gwt-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-6" parent="1" style="sketch=0;outlineConnect=0;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_availability_zone;strokeColor=#9673a6;fillColor=#e1d5e7;verticalAlign=top;align=left;spacingLeft=30;dashed=1;" value="Availability Zone A – us-west-2a" vertex="1">
+          <mxGeometry height="100" width="210" x="20" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-8" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#7EA6E0;strokeColor=none;shape=mxgraph.alibaba_cloud.eci_elastic_container_instance;" value="" vertex="1">
+          <mxGeometry height="38.4" width="54.900000000000006" x="94.10000000000002" y="350.8" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-9" parent="1" style="text;whiteSpace=wrap;html=1;" value="EC2 Instance 1 – Web Server" vertex="1">
+          <mxGeometry height="40" width="190" x="31.220000000000027" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-7" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#A9C4EB;strokeColor=none;shape=mxgraph.alibaba_cloud.eci_elastic_container_instance;verticalAlign=bottom;" value="&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="57.18" x="89" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-51" edge="1" parent="1" source="K72uzQNjWonQBQvB_gwt-14" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="K72uzQNjWonQBQvB_gwt-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-14" parent="1" style="text;whiteSpace=wrap;html=1;" value="EC2 Instance 2 – Web Server" vertex="1">
+          <mxGeometry height="40" width="190" x="40" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-15" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=light-dark(#744F67,#CDA2BE);dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.autoscaling;" value="AWS Auto Scaling" vertex="1">
+          <mxGeometry height="110" width="80" x="613.72" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-16" parent="1" style="text;whiteSpace=wrap;html=1;" value="Minimum: 2 | Desired: 2 | Maximum: 4" vertex="1">
+          <mxGeometry height="40" width="240" x="290" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="K72uzQNjWonQBQvB_gwt-17" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=light-dark(#B5739D,#CDA2BE);strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.instance_with_cloudwatch2;labelPerimeter=1;" value="Amazon CloudWatch" vertex="1">
+          <mxGeometry height="48" width="48" x="89" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-32" edge="1" parent="1" source="DTdnaQnxGeFfS3qU8v7E-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="K72uzQNjWonQBQvB_gwt-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-1" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.users;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="89" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-41" edge="1" parent="1" source="DTdnaQnxGeFfS3qU8v7E-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DTdnaQnxGeFfS3qU8v7E-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-7" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.elastic_beanstalk;horizontal=1;" value="AWS Elastic Beanstalk" vertex="1">
+          <mxGeometry height="110" width="80" x="355" y="142.7" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="AWS Cloud – US West (Oregon) – us-west-2" vertex="1">
+          <mxGeometry height="15" width="327.55" x="240" y="7.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-40" edge="1" parent="1" source="DTdnaQnxGeFfS3qU8v7E-15" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DTdnaQnxGeFfS3qU8v7E-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-15" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.users;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-43" edge="1" parent="1" source="DTdnaQnxGeFfS3qU8v7E-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DTdnaQnxGeFfS3qU8v7E-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-16" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.users;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="631" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-42" edge="1" parent="1" source="DTdnaQnxGeFfS3qU8v7E-17" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DTdnaQnxGeFfS3qU8v7E-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-17" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.application_load_balancer;" value="&lt;code&gt;Application Load Balancer (ALB)&lt;/code&gt;" vertex="1">
+          <mxGeometry height="125" width="78" x="355" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-18" parent="1" style="fontStyle=0;html=1;whiteSpace=wrap;" value="Instance 2" vertex="1">
+          <mxGeometry height="40" width="120" x="330" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-19" parent="1" style="fontStyle=0;html=1;whiteSpace=wrap;" value="Instance 2" vertex="1">
+          <mxGeometry height="40" width="120" x="330" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Version Capstone v6" vertex="1">
+          <mxGeometry height="30" width="167.55" x="306.22" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-44" edge="1" parent="1" source="DTdnaQnxGeFfS3qU8v7E-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DTdnaQnxGeFfS3qU8v7E-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-22" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.cloudformation;" value="AWS CloudFormation" vertex="1">
+          <mxGeometry height="110" width="80" x="621" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="&lt;ul&gt;&lt;li&gt;&lt;p&gt;Stack: &lt;code&gt;capstone-cfn-stack&lt;/code&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Template: &lt;code&gt;capstone-cfn.yaml&lt;/code&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Status: &lt;code&gt;CREATE_COMPLETE&lt;/code&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="277.45" x="515" y="296.25" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-24" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.application_load_balancer;" value="&lt;code&gt;Application Load Balancer (ALB)&lt;/code&gt;" vertex="1">
+          <mxGeometry height="125" width="78" x="623" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-45" edge="1" parent="1" source="DTdnaQnxGeFfS3qU8v7E-25" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DTdnaQnxGeFfS3qU8v7E-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-25" parent="1" style="sketch=0;outlineConnect=0;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_availability_zone;strokeColor=#9673a6;fillColor=#e1d5e7;verticalAlign=top;align=left;spacingLeft=30;dashed=1;" value="Availability Zone A – us-west-2a" vertex="1">
+          <mxGeometry height="100" width="210" x="557" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-54" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="672" y="690" as="sourcePoint" />
+            <mxPoint x="672" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-26" parent="1" style="sketch=0;outlineConnect=0;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_availability_zone;strokeColor=#9673a6;fillColor=#e1d5e7;verticalAlign=top;align=left;spacingLeft=30;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Availability Zone B – us-west-2b" vertex="1">
+          <mxGeometry height="100" width="210" x="557" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-27" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#7EA6E0;strokeColor=none;shape=mxgraph.alibaba_cloud.eci_elastic_container_instance;" value="" vertex="1">
+          <mxGeometry height="38.4" width="54.900000000000006" x="634.5500000000001" y="675.8" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-53" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" target="DTdnaQnxGeFfS3qU8v7E-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="697" y="474" as="sourcePoint" />
+            <mxPoint x="647" y="524" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-28" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#7EA6E0;strokeColor=none;shape=mxgraph.alibaba_cloud.eci_elastic_container_instance;" value="" vertex="1">
+          <mxGeometry height="38.4" width="54.900000000000006" x="633.55" y="543" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-29" parent="1" style="text;whiteSpace=wrap;html=1;" value="EC2 Instance 1 – Web Server" vertex="1">
+          <mxGeometry height="40" width="190" x="577" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-30" parent="1" style="text;whiteSpace=wrap;html=1;" value="EC2 Instance 2 – Web Server" vertex="1">
+          <mxGeometry height="40" width="190" x="577" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="DTdnaQnxGeFfS3qU8v7E-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;horizontal=1;labelPosition=center;verticalLabelPosition=middle;" value="Min:2 | Desired:2 | Max:4" vertex="1">
+          <mxGeometry height="30" width="230" x="537" y="880" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
