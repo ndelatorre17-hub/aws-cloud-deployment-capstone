@@ -44,6 +44,10 @@ AWS-Capstone-Architecture.drawio – Editable architecture diagram.
 
 AWS-Capstone-Architecture.png – Architecture diagram image.
 
+## Architecture Diagram
+
+![AWS Capstone Architecture](AWS-Capstone-Architecture.png)
+
 
 How to Deploy
 
